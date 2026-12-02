@@ -1,0 +1,21 @@
+.nojekyll
+  s_512f9e72f58b31::t_1a54aaaa9fcb33 1
+index.html
+  s_512f9e72f58b31::t_54410d1e009738 1-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d01a5d030dc4572ca03b3a80ec4ac2a8e08b8e79",
+  "prompts": {},
+  "sessions": {
+    "s_512f9e72f58b31": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "871a94d5-f868-4056-bdc0-3b6658331b05",
+        "model": "unknown"
+      },
+      "human_author": "shadabaj <shadabansari.iyc@gmail.com>"
+    }
+  }
+}
